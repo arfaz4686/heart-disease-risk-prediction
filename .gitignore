@@ -1,0 +1,28 @@
+# Data files (download instructions are in README)
+data/*.csv
+data/*.data
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (often large, regenerate as needed)
+*.pkl
+*.joblib
+*.h5
+
+# Jupyter
+*.ipynb_checkpoints
